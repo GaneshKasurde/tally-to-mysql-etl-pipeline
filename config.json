@@ -1,0 +1,21 @@
+{
+  "database": {
+    "technology": "mysql",
+    "server": "localhost",
+    "port": 3306,
+    "schema": "Database_name",
+    "username": "Your_username",
+    "password": "Your_Password",
+    "loadmethod": "upsert"
+  },
+  "tally": {
+    "definition": "tally-export-config-incremental.yaml",
+    "server": "localhost",
+    "port": 9001,
+    "company": "V.G. ALLOYS - (25-26)",
+    "fromdate": "20000101",
+    "todate": "20301231",
+    "sync": "full",
+    "frequency": 60
+  }
+}
